@@ -32,7 +32,7 @@
   - コンポーネントライブラリ: BootStrap(よてい)
 - 開発ツール
   - パッケージ管理: pnpm
-  - CI/CD: Github Actions
+  - CI: Github Actions
 
 ## 開発フロー
 
