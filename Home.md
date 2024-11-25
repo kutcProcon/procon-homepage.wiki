@@ -20,7 +20,8 @@
 ## リンク集
 
 - Web ページ
-  - 本番環境(まだない vercel でデプロイよてい)
+  - 本番環境(まだない)
+  - [検証環境](https://procon-homepage.vercel.app/)
 - [GitHub](https://github.com/mokkun55/proconHomePage)
 <!-- TODO: 後で作る -->
 - Vercel(まだない)
