@@ -24,7 +24,7 @@
   - [検証環境](https://procon-homepage.vercel.app/)
 - [GitHub](https://github.com/mokkun55/proconHomePage)
 <!-- TODO: 後で作る -->
-- Vercel(まだない)
+- [Vercel](https://vercel.com/mokkuns-projects/procon-homepage)(mokkunしか見れない)
 
 ## 技術スタック
 
