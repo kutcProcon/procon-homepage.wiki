@@ -12,8 +12,7 @@
 また、
 
 - [環境構築](環境構築)
-<!-- TODO: まだない。後で書く  -->
-- 設計ページ
+- [設計ページ](設計ページ)
 
 は別ページで説明しています
 
@@ -23,14 +22,12 @@
   - 本番環境(まだない)
   - [検証環境](https://procon-homepage.vercel.app/)
 - [GitHub](https://github.com/mokkun55/proconHomePage)
-<!-- TODO: 後で作る -->
-- [Vercel](https://vercel.com/mokkuns-projects/procon-homepage)(mokkunしか見れない)
+- [Vercel](https://vercel.com/mokkuns-projects/procon-homepage)(mokkun しか見れない)
 
 ## 技術スタック
 
 - フロントエンド
-  - フレームワーク: Vite + React + TypeScript
-  - コンポーネントライブラリ: BootStrap(よてい)
+  - フレームワーク: Next.js + typescript + tailwindcss
 - 開発ツール
   - パッケージ管理: pnpm
   - CI: Github Actions
