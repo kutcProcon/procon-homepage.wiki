@@ -28,9 +28,13 @@
 ## 技術スタック
 
 - フロントエンド
-  - フレームワーク: Next.js + typescript + tailwindcss
+  - フレームワーク: Next.js + typescript
+  - スタイル: mantine + sass
 - 開発ツール
   - パッケージ管理: pnpm
+  - formater / linter: biome
+  - フックツール: lefthook
+  - スペルチェック: cSpell
   - CI: Github Actions
 
 ## 開発フロー
